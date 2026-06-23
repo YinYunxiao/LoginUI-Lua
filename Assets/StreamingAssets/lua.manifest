@@ -1,0 +1,42 @@
+ManifestFileVersion: 0
+CRC: 2097263884
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: ef40e11acc96129bf024cc9483131393
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: ef40e11acc96129bf024cc9483131393
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/LuaTxt/BasePanel.txt
+- Assets/LuaTxt/Main.txt
+- Assets/LuaTxt/JsonManager.txt
+- Assets/LuaTxt/RegisterPanel.txt
+- Assets/LuaTxt/Namespeace.txt
+- Assets/LuaTxt/RightServerButton.txt
+- Assets/LuaTxt/ServerPanel.txt
+- Assets/LuaTxt/LuaJson.txt
+- Assets/LuaTxt/LoginPanel.txt
+- Assets/LuaTxt/LoginDataManager.txt
+- Assets/LuaTxt/ServerManager.txt
+- Assets/LuaTxt/UIManager.txt
+- Assets/LuaTxt/LuaMonoBehavior.txt
+- Assets/LuaTxt/TipsPanel.txt
+- Assets/LuaTxt/LuaObject.txt
+- Assets/LuaTxt/LeftServerButton.txt
+- Assets/LuaTxt/AccountManager.txt
+- Assets/LuaTxt/SingleBase.txt
+- Assets/LuaTxt/ChangeServerPanel.txt
+- Assets/LuaTxt/GameSetting.txt
+- Assets/LuaTxt/ServerInfo.txt
+- Assets/LuaTxt/BackgroundPanel.txt
+- Assets/LuaTxt/AssetBundleManager.txt
+Dependencies: []
